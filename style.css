@@ -1,0 +1,32 @@
+/* MiLog website: same colours as the app (logo orange #DA7757, cream #F1EEE7, dark #0B1220) */
+:root{--bg:#F1EEE7;--card:#FFFFFF;--ink:#201A17;--mut:#6B625C;--line:#E4DED4;--brand:#DA7757;--soft:#F6DDD3;--low:#F59E0B;--high:#8B5CF6}
+@media (prefers-color-scheme: dark){:root{--bg:#0B1220;--card:#131B2C;--ink:#E7E5E4;--mut:#9CA3AF;--line:#243049;--soft:#3A2620}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+a{color:var(--brand)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--card)}
+header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:10px}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px}nav a{color:var(--mut);text-decoration:none}nav a:hover,nav a.on{color:var(--brand)}
+main{padding:36px 0 56px}
+h1{font-size:30px;line-height:1.25;margin:0 0 10px}h2{font-size:20px;margin:34px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.lead{font-size:18px;color:var(--mut);margin:0 0 24px}
+.hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin:10px 0 8px}
+.hero img{width:120px;height:120px;border-radius:28px}
+.hero div{flex:1;min-width:260px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:16px;margin:6px 8px 6px 0}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.off{background:var(--line);color:var(--mut);cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:26px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.card h3{margin-top:0}
+.card p{margin:0;color:var(--mut)}
+.note{background:var(--soft);border-radius:14px;padding:14px 18px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:13px}
+ul,ol{padding-left:22px}li{margin:4px 0}
+.mut{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap}footer a{color:var(--mut)}
+@media(max-width:600px){nav{gap:12px;font-size:13px}h1{font-size:25px}.hero img{width:88px;height:88px}}
