@@ -4,81 +4,155 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MiLog: mileage log and offline directions for Lesotho</title>
-<meta name="description" content="MiLog records vehicle mileage automatically, splits highlands and lowlands kilometres, works without internet and gives talking offline directions across Lesotho.">
+<meta name="description" content="MiLog records vehicle mileage, splits highlands and lowlands kilometres, works without signal and talks you to your destination across Lesotho.">
 <link rel="icon" type="image/png" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-<style>
-.video-hero{position:relative;overflow:hidden;border-radius:24px;min-height:440px;display:flex;align-items:flex-end;margin:0 0 30px;background:#0B1220}
-.video-hero video,.video-hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.video-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,32,.15) 0%,rgba(11,18,32,.82) 100%)}
-.video-hero .in{position:relative;z-index:1;padding:32px;color:#fff;max-width:640px}
-.video-hero h1{font-size:38px;margin:14px 0 8px;color:#fff}
-.video-hero p{font-size:18px;margin:0 0 18px;color:#F1EEE7}
-.video-hero .logo{width:72px;height:72px;border-radius:18px}
-.photos{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:180px 180px;gap:10px;margin:28px 0}
-.photos img{width:100%;height:100%;object-fit:cover;border-radius:16px;display:block}
-.photos img:first-child{grid-row:span 2}
-.zone{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-.credit{font-size:12px;color:var(--mut)}
-@media(max-width:600px){.video-hero{min-height:420px}.video-hero h1{font-size:29px}.video-hero .in{padding:22px}.photos{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px 150px}.photos img:first-child{grid-column:span 2;grid-row:auto}}
-</style>
 </head>
 <body>
-<header><div class="wrap">
-  <a class="brand" href="/"><img src="/logo.png" alt="">MiLog</a>
-  <nav><a href="/" class="on">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/delete-account/">Delete account</a></nav>
-</div></header>
 
-<main><div class="wrap">
-  <section class="video-hero">
-    <img class="poster" src="https://images.pexels.com/videos/18125352/pexels-photo-18125352.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="">
-    <video autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/18125352/pexels-photo-18125352.jpeg?auto=compress&cs=tinysrgb&w=1600">
-      <source src="https://videos.pexels.com/video-files/18125352/18125352-hd_1280_720_30fps.mp4" type="video/mp4">
-    </video>
+<header class="top">
+  <a class="brand" href="/"><img src="/logo.png" alt="">MiLog</a>
+  <nav><a href="/" class="on">Home</a><a href="/pricing/">Pricing</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/delete-account/">Delete account</a></nav>
+</header>
+
+<!-- 1. full-screen video -->
+<section class="bleed" style="--shade:linear-gradient(0deg,rgba(11,18,32,.9) 0%,rgba(11,18,32,.35) 55%,rgba(11,18,32,.25) 100%)">
+  <video class="bg" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/18125352/pexels-photo-18125352.jpeg?auto=compress&cs=tinysrgb&w=2000">
+    <source src="https://videos.pexels.com/video-files/18125352/18125352-hd_1920_1080_30fps.mp4" type="video/mp4" media="(min-width: 900px)">
+    <source src="https://videos.pexels.com/video-files/18125352/18125352-hd_1280_720_30fps.mp4" type="video/mp4">
+  </video>
+  <div class="in">
+    <p class="kicker">Mileage log · Offline directions · Lesotho</p>
+    <h1 class="huge">Every kilometre.<br>Even with no signal.</h1>
+    <p class="lede">MiLog counts how far your car drives, knows when you are in the highlands or the lowlands, and talks you to where you are going. On any road in Lesotho, with or without internet.</p>
+    <div class="btns">
+      <span class="btn off">Coming soon on Google Play</span>
+      <a class="btn line" href="/pricing/">See prices</a>
+    </div>
+  </div>
+  <span class="scroll">Scroll</span>
+</section>
+
+<!-- 2. lowlands | highlands -->
+<div class="split">
+  <section class="bleed" style="--shade:linear-gradient(0deg,rgba(11,18,32,.92) 0%,rgba(11,18,32,.25) 70%)">
+    <img class="bg" src="https://images.pexels.com/photos/32423814/pexels-photo-32423814/free-photo-of-scenic-landscape-of-lesotho-s-mountainous-terrain.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Fields below the mountains in Lesotho" loading="lazy">
     <div class="in">
-      <img class="logo" src="/logo.png" alt="MiLog logo">
-      <h1>Every kilometre, counted. Even without signal.</h1>
-      <p>MiLog is a mileage log and offline navigation app for Lesotho. It records how far a vehicle drives, works out which kilometres were in the highlands and which in the lowlands, and talks you to your destination, with or without internet.</p>
-      <span class="btn off" title="MiLog is being prepared for Google Play">Coming soon on Google Play</span>
+      <p class="kicker">Below the line</p>
+      <h2 class="mid-h"><span class="zone-dot" style="background:var(--low)"></span>Lowlands</h2>
+      <p class="lede">Maseru, Teyateyaneng, Leribe, Mafeteng, Mohale's Hoek. Kilometres here are counted at your lowlands rate.</p>
     </div>
   </section>
+  <section class="bleed" style="--shade:linear-gradient(0deg,rgba(11,18,32,.92) 0%,rgba(11,18,32,.25) 70%)">
+    <img class="bg" src="https://images.pexels.com/photos/39368633/pexels-photo-39368633/free-photo-of-aerial-view-of-mokhotlong-highlands-in-lesotho.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Aerial view of the Mokhotlong highlands" loading="lazy">
+    <div class="in">
+      <p class="kicker">Above 1,800 m</p>
+      <h2 class="mid-h"><span class="zone-dot" style="background:var(--high)"></span>Highlands</h2>
+      <p class="lede">Semonkong, Thaba-Tseka, Mokhotlong, Qacha's Nek. MiLog switches to your highlands rate the moment you cross, and says so out loud.</p>
+    </div>
+  </section>
+</div>
 
-  <h2>What MiLog does</h2>
-  <div class="grid">
-    <div class="card"><h3>Automatic mileage log</h3><p>Start a trip and drive. MiLog measures the distance from GPS, with pauses, odometer readings and a full trip history.</p></div>
-    <div class="card"><h3><span class="zone" style="background:var(--low)"></span>Lowlands and <span class="zone" style="background:var(--high)"></span>highlands</h3><p>It knows where the highlands begin and splits the kilometres, so trips can be charged at the right rate for each. A voice tells you when you cross over.</p></div>
-    <div class="card"><h3>Works without internet</h3><p>Maps, directions and mileage all work offline. Download the Lesotho map once, then drive anywhere, even where there is no signal.</p></div>
-    <div class="card"><h3>Talking directions</h3><p>Search for any place, even if it is misspelled, or use a location shared on WhatsApp. Turn-by-turn voice directions, with map and satellite views.</p></div>
-    <div class="card"><h3>PDF trip reports</h3><p>A clear report for every trip: route map, kilometres per zone and cost, with the driver's and authoriser's signatures.</p></div>
-    <div class="card"><h3>For car-hire companies</h3><p>Driver accounts, a live map of your cars on the road, all trips in one place, your own rates and highlands line, and reports anyone can verify.</p></div>
+<!-- 3. offline -->
+<section class="bleed">
+  <img class="bg" src="https://images.pexels.com/photos/37513826/pexels-photo-37513826/free-photo-of-scenic-view-of-lesotho-s-mountain-village.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="A mountain village in Lesotho" loading="lazy">
+  <div class="in">
+    <p class="kicker">Works without internet</p>
+    <h2 class="big">No signal.<br>Still counting.</h2>
+    <p class="lede">Download the Lesotho map once. After that, the map, the mileage and the directions all work in the mountains, where the network does not reach. Company trips sync to the office the next time the phone finds signal.</p>
   </div>
+</section>
 
-  <div class="photos">
-    <img src="https://images.pexels.com/photos/39368633/pexels-photo-39368633/free-photo-of-aerial-view-of-mokhotlong-highlands-in-lesotho.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Aerial view of the Mokhotlong highlands, Lesotho" loading="lazy">
-    <img src="https://images.pexels.com/photos/32423814/pexels-photo-32423814/free-photo-of-scenic-landscape-of-lesotho-s-mountainous-terrain.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fields and mountains in Lesotho" loading="lazy">
-    <img src="https://images.pexels.com/photos/29625530/pexels-photo-29625530/free-photo-of-snow-capped-mountains-in-teyateyaneng-lesotho.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Snow on the mountains near Teyateyaneng" loading="lazy">
-    <img src="https://images.pexels.com/photos/37513826/pexels-photo-37513826/free-photo-of-scenic-view-of-lesotho-s-mountain-village.jpeg?auto=compress&cs=tinysrgb&w=700" alt="A mountain village in Lesotho" loading="lazy">
-    <img src="https://images.pexels.com/photos/34347552/pexels-photo-34347552/free-photo-of-majestic-rock-formation-in-lesotho-s-scenic-landscape.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Rock formations near Teyateyaneng" loading="lazy">
+<!-- 4. directions, second video -->
+<section class="bleed" style="--shade:linear-gradient(270deg,rgba(11,18,32,.88) 0%,rgba(11,18,32,.5) 50%,rgba(11,18,32,.15) 100%)">
+  <video class="bg" autoplay muted loop playsinline preload="none" poster="https://images.pexels.com/videos/34862019/pexels-photo-34862019.jpeg?auto=compress&cs=tinysrgb&w=2000">
+    <source src="https://videos.pexels.com/video-files/34862019/14774403_1280_720_30fps.mp4" type="video/mp4">
+  </video>
+  <div class="in" style="align-items:flex-end;text-align:right">
+    <p class="kicker">Talking directions</p>
+    <h2 class="big">Spell it wrong.<br>It still finds it.</h2>
+    <p class="lede" style="margin-left:auto">Over 15,000 places across Lesotho: villages, clinics, schools, shops, roads. Type "Semongkong" and get Semonkong. Paste a location someone sent you on WhatsApp, or tap the map. Turn-by-turn voice directions in map or satellite view.</p>
   </div>
+</section>
 
-  <h2>Two ways to use MiLog</h2>
-  <div class="grid">
-    <div class="card"><h3>Free</h3><p>For anyone. No account needed: accept the terms and go. Mileage log, offline maps and talking directions. Your trips stay on your phone. The free version may show adverts, which are chosen on your phone and never shown while driving.</p></div>
-    <div class="card"><h3>Company account</h3><p>For car-hire and fleet companies. Each driver signs in with an account approved by MiLog. Trips sync to the company's office dashboard when the phone has signal, with a live map, verified reports and no adverts.</p></div>
+<!-- 5. everything it does, written on a photo -->
+<section class="bleed" style="--shade:linear-gradient(0deg,rgba(11,18,32,.93) 0%,rgba(11,18,32,.7) 60%,rgba(11,18,32,.45) 100%)">
+  <img class="bg" src="https://images.pexels.com/photos/29625530/pexels-photo-29625530/free-photo-of-snow-capped-mountains-in-teyateyaneng-lesotho.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="Snow on the mountains near Teyateyaneng" loading="lazy">
+  <div class="in">
+    <p class="kicker">In the app</p>
+    <h2 class="big">Built for the trip,<br>and the paperwork after.</h2>
+    <div class="list">
+      <div><span>01</span><b>Start, pause, end</b><p>One tap to start a trip. Pause for lunch. Odometer readings at the start and end.</p></div>
+      <div><span>02</span><b>Kilometres per zone</b><p>Lowlands and highlands counted apart, with your rates and standing charge.</p></div>
+      <div><span>03</span><b>PDF report</b><p>Route map, kilometres, cost, and the driver's and authoriser's signatures.</p></div>
+      <div><span>04</span><b>Your own line</b><p>Move the highlands boundary on the map, or use altitude instead.</p></div>
+      <div><span>05</span><b>Map or satellite</b><p>Choose the view on the road and in the report.</p></div>
+      <div><span>06</span><b>Light or dark</b><p>Easy to read in the sun and at night.</p></div>
+    </div>
   </div>
+</section>
 
-  <div class="note">
-    <b>Run a car-hire or fleet company?</b> Email
-    <a href="mailto:samuel.mefane@maclesotho.com?subject=MiLog%20for%20my%20company">samuel.mefane@maclesotho.com</a> and we will set up your licences.
+<!-- 6. free | companies -->
+<div class="split">
+  <section class="bleed">
+    <img class="bg" src="https://images.pexels.com/photos/20451998/pexels-photo-20451998/free-photo-of-shepherds-on-horses-with-sheep-on-dirt-road.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Shepherds on horseback on a dirt road" loading="lazy">
+    <div class="in">
+      <p class="kicker">Free</p>
+      <h2 class="mid-h">For everyone<br>on the road.</h2>
+      <p class="lede">No account. Accept the terms and drive. Your trips stay on your phone. The free version may show adverts, never while you are driving.</p>
+    </div>
+  </section>
+  <section class="bleed" style="--shade:linear-gradient(0deg,rgba(150,70,44,.95) 0%,rgba(218,119,87,.55) 100%)">
+    <img class="bg" src="https://images.pexels.com/photos/34347552/pexels-photo-34347552/free-photo-of-majestic-rock-formation-in-lesotho-s-scenic-landscape.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Rock formations near Teyateyaneng" loading="lazy">
+    <div class="in">
+      <p class="kicker" style="color:#fff">For car-hire companies</p>
+      <h2 class="mid-h">See every car.<br>Bill every kilometre.</h2>
+      <p class="lede">Driver accounts approved by MiLog. Trips land in your office dashboard as soon as the phone has signal. A live map of your cars, your own rates, and reports anyone can check. No adverts.</p>
+      <div class="btns"><a class="btn line" href="/pricing/">From M29 per driver</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- 7. pricing -->
+<section class="bleed mid" id="pricing" style="--shade:linear-gradient(0deg,rgba(11,18,32,.96) 0%,rgba(11,18,32,.84) 100%)">
+  <img class="bg" src="https://images.pexels.com/photos/39368633/pexels-photo-39368633/free-photo-of-aerial-view-of-mokhotlong-highlands-in-lesotho.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="" loading="lazy">
+  <div class="in">
+    <p class="kicker">Pricing · Maloti per driver, per month</p>
+    <h2 class="big">Cheaper than<br>a tracker.</h2>
+    <div class="plans">
+      <div class="plan"><h3>Free</h3><div class="price">M0</div><span class="per">for everyone</span><p>Mileage log, offline maps and directions. Data stays on your phone.</p></div>
+      <div class="plan hot"><h3>1 to 5 drivers</h3><div class="price">M49</div><span class="per">per driver / month</span><p>Small car-hire firms.</p></div>
+      <div class="plan"><h3>6 to 20 drivers</h3><div class="price">M39</div><span class="per">per driver / month</span><p>Growing fleets.</p></div>
+      <div class="plan"><h3>21+ drivers</h3><div class="price">M29</div><span class="per">per driver / month</span><p>Large fleets and government.</p></div>
+    </div>
+    <ul class="incl">
+      <li>Office dashboard and live map</li><li>Verified trip reports</li><li>Your own rates and highlands line</li>
+      <li>No adverts</li><li>Free 30-day trial</li><li>No setup fee, no hardware</li>
+    </ul>
+    <p class="small">Pay yearly and get 2 months free. You pay per driver, not per car: drivers can switch between your cars.</p>
   </div>
+</section>
 
-  <p class="credit">Photos and video: <a href="https://www.pexels.com">Pexels</a>.</p>
-</div></main>
+<!-- 8. last word -->
+<section class="bleed mid short" style="--shade:linear-gradient(90deg,rgba(11,18,32,.9) 0%,rgba(11,18,32,.45) 100%)">
+  <img class="bg" src="https://images.pexels.com/photos/32423814/pexels-photo-32423814/free-photo-of-scenic-landscape-of-lesotho-s-mountainous-terrain.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="" loading="lazy">
+  <div class="in">
+    <h2 class="big">Run a car-hire company?</h2>
+    <p class="lede">Email us and we will set up your drivers, with a free 30-day trial.</p>
+    <div class="btns">
+      <a class="btn" href="mailto:samuel.mefane@maclesotho.com?subject=MiLog%20for%20my%20company">samuel.mefane@maclesotho.com</a>
+      <span class="btn off">Coming soon on Google Play</span>
+    </div>
+  </div>
+</section>
 
-<footer><div class="wrap">
-  <span>© 2026 MiLog · maclesotho.com</span>
-  <a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/delete-account/">Delete account</a>
-  <a href="mailto:samuel.mefane@maclesotho.com">samuel.mefane@maclesotho.com</a>
-</div></footer>
+<footer>
+  <div><a class="brand" href="/"><img src="/logo.png" alt="">MiLog</a><p>Mileage log and offline directions for Lesotho.</p></div>
+  <div><div class="b">MiLog</div><a href="/pricing/">Pricing</a><a href="mailto:samuel.mefane@maclesotho.com">samuel.mefane@maclesotho.com</a></div>
+  <div><div class="b">Legal</div><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/delete-account/">Delete account</a></div>
+  <div class="credit">© 2026 MiLog by Samuel Mefane. Photos and video from <a href="https://www.pexels.com" style="display:inline">Pexels</a>.</div>
+</footer>
 </body>
 </html>
