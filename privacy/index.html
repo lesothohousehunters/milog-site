@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="/style.css?v=4">
 </head>
 <body>
 
@@ -44,7 +44,7 @@
     <li><b>Trips, vehicles, reports and signatures stay on your phone.</b> We do not receive them. "Delete my data" in Settings removes them.</li>
     <li><b>Your location stays on your phone.</b> It is used on the phone to measure distance, detect highlands and lowlands, and give directions.</li>
     <li><b>Anonymous usage count.</b> When your phone has internet, it sends us, for each day MiLog was used: the date, and whether it was the phone's first day ever, its first day that week and its first day that month (yes or no), plus the app version and whether it is Android. No name, account, phone number, device ID, advertising ID or location is sent. We only keep daily totals, so no phone can be told apart. You can switch this off in Settings ("Share anonymous usage count").</li>
-    <li><b>Adverts.</b> The free version may show adverts. They are chosen on your phone, are never shown while you drive, and your location is not sent to choose them. We do not use advertising networks or advertising IDs.</li>
+    <li><b>Adverts.</b> The free version may show adverts. When your phone has internet it downloads the current adverts and their pictures from our server and keeps them, so they also show offline. Which advert to show is chosen on your phone; adverts are never shown while you drive, and your location is not sent to choose them. With the anonymous usage count switched on, the phone also sends, per advert and day, how many times it was shown and tapped (totals only, no ID). We do not use advertising networks or advertising IDs.</li>
   </ul>
 
   <h2 id="s3">3. Company accounts (drivers and office users)</h2>
@@ -54,7 +54,7 @@
     <tr><td>Name, email, phone number, your company and role (driver or office)</td><td>To sign you in and let MiLog and your company approve and manage your account</td></tr>
     <tr><td>Password</td><td>To sign you in. It is stored only in protected (hashed) form by our database provider; we cannot read it</td></tr>
     <tr><td>A random ID created by the app when it is installed, the app version and when the app last connected</td><td>A driver account works on one phone at a time (licence protection). This is not a hardware or advertising ID</td></tr>
-    <tr><td>Trips: start and end time, odometer readings, vehicle and number plate, purpose and hirer if entered, pauses, kilometres in the highlands and lowlands, rates and cost</td><td>The company's vehicle mileage log and billing</td></tr>
+    <tr><td>Trips: start and end time, odometer readings, vehicle and number plate, purpose and hirer if entered, pauses, kilometres in the highlands, the lowlands and outside Lesotho, rates and cost</td><td>The company's vehicle mileage log and billing</td></tr>
     <tr><td>Location during trips: route points (position, height, accuracy, speed, time), zone changes, and the car's latest position while a trip is running</td><td>The route map in reports, the split between highlands and lowlands, and the office's live map of its cars</td></tr>
   </table>
   <p><b>Location is only recorded during a trip that the driver starts</b> (or directions the user starts), and a notification shows while it is on, also with the screen off. Nothing is recorded when no trip is running.
@@ -68,7 +68,7 @@
   <h2 id="s5">5. Services we use</h2>
   <table>
     <tr><th>Service</th><th>What it receives</th></tr>
-    <tr><td>Supabase (database and sign-in), servers in Ireland (EU)</td><td>Company account data and trips above, and the anonymous daily usage totals</td></tr>
+    <tr><td>Supabase (database and sign-in), servers in Ireland (EU)</td><td>Company account data and trips above, the anonymous daily usage and advert totals, and the advert pictures your phone downloads (it sees your device's network address)</td></tr>
     <tr><td>GitHub (hosts this website, the office dashboard and the offline map files)</td><td>Your device's network address when it loads these pages or downloads the map</td></tr>
     <tr><td>Esri and OpenStreetMap map servers</td><td>When online, the app loads map and satellite pictures (and the map picture in PDF reports) from these servers. Like any website, they see your device's network address and which map area is requested</td></tr>
     <tr><td>Google</td><td>Only if you paste a shortened Google Maps link (maps.app.goo.gl): the app opens that link to read the coordinates</td></tr>
@@ -112,7 +112,8 @@
   <div><a class="brand" href="/"><img src="/logo.png" alt="">MiLog</a><p>Mileage log and offline directions for Lesotho.</p></div>
   <div><div class="b">MiLog</div><a href="/pricing/">Pricing</a><a href="mailto:samuel.mefane@maclesotho.com">samuel.mefane@maclesotho.com</a></div>
   <div><div class="b">Legal</div><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/delete-account/">Delete account</a></div>
-  <div class="credit">© 2026 MiLog by Samuel Mefane. Photos and video from <a href="https://www.pexels.com" style="display:inline">Pexels</a>.</div>
+  <div class="credit">© 2026 MiLog by Samuel Mefane. Photos and video from <a href="https://www.pexels.com" style="display:inline">Pexels</a>. Google Play and the Google Play logo are trademarks of Google LLC. AppGallery badge: <a href="https://commons.wikimedia.org/wiki/File:Huawei_AppGallery_Badge_Black_EN.svg" style="display:inline">Serkan Aydin</a>, CC BY 4.0.</div>
 </footer>
+<script src="/site.js?v=1"></script>
 </body>
 </html>

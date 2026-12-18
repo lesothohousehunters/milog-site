@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="/style.css?v=4">
 </head>
 <body>
 
@@ -27,12 +27,29 @@
     <p class="kicker">Mileage log · Offline directions · Lesotho</p>
     <h1 class="huge">Every kilometre.<br>Even with no signal.</h1>
     <p class="lede">MiLog counts how far your car drives, knows when you are in the highlands or the lowlands, and talks you to where you are going. On any road in Lesotho, with or without internet.</p>
-    <div class="btns">
-      <span class="btn off">Coming soon on Google Play</span>
+    <div class="stores">
+      <a class="store play" data-store="play" aria-label="Get it on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a>
+      <a class="store" data-store="appgallery" aria-label="Explore it on AppGallery"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Huawei_AppGallery_Badge_Black_EN.svg" alt="Explore it on AppGallery"></a>
       <a class="btn line" href="/pricing/">See prices</a>
     </div>
   </div>
   <span class="scroll">Scroll</span>
+</section>
+
+<!-- real screenshots of the app -->
+<section class="phones-wrap" id="app">
+  <p class="kicker">The real app</p>
+  <h2 class="big">This is MiLog.</h2>
+  <p class="lede">Screenshots taken from the app running on an Android phone, with a real trip from Maseru to Semonkong.</p>
+  <div class="phones">
+      <div class="phone"><div class="frame"><img src="/screens/06_active_trip.jpg" alt="MiLog app: Live trip" loading="lazy"></div><b>Live trip</b><p>Kilometres per zone, the rate and a voice that tells you when you cross.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/04_directions.jpg" alt="MiLog app: Offline directions" loading="lazy"></div><b>Offline directions</b><p>Maseru to Semonkong, planned on the phone without internet.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/02_trip.jpg" alt="MiLog app: Trip summary" loading="lazy"></div><b>Trip summary</b><p>Lowlands, highlands, odometer and cost the moment you finish.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/03_report.jpg" alt="MiLog app: PDF report" loading="lazy"></div><b>PDF report</b><p>Route map, kilometres and signatures, ready to send.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/01_home.jpg" alt="MiLog app: Home" loading="lazy"></div><b>Home</b><p>Your vehicles and rates at a glance.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/07_active_trip_dark.jpg" alt="MiLog app: Dark mode" loading="lazy"></div><b>Dark mode</b><p>Easy on the eyes at night.</p></div>
+      <div class="phone"><div class="frame"><img src="/screens/05_boundary.jpg" alt="MiLog app: Your own line" loading="lazy"></div><b>Your own line</b><p>Where the highlands start, on the map.</p></div>
+  </div>
 </section>
 
 <!-- 2. lowlands | highlands -->
@@ -52,6 +69,32 @@
       <h2 class="mid-h"><span class="zone-dot" style="background:var(--high)"></span>Highlands</h2>
       <p class="lede">Semonkong, Thaba-Tseka, Mokhotlong, Qacha's Nek. MiLog switches to your highlands rate the moment you cross, and says so out loud.</p>
     </div>
+  </section>
+</div>
+
+<!-- odometer: driving video + dashboard photos -->
+<section class="bleed" style="--shade:linear-gradient(0deg,rgba(11,18,32,.92) 0%,rgba(11,18,32,.45) 60%,rgba(11,18,32,.3) 100%)">
+  <video class="bg" autoplay muted loop playsinline preload="none" poster="https://images.pexels.com/videos/15291182/videographie-0136-15291182.jpeg?auto=compress&cs=tinysrgb&w=2000">
+    <source src="https://videos.pexels.com/video-files/15291182/15291182-hd_1366_576_24fps.mp4" type="video/mp4">
+  </video>
+  <div class="in">
+    <p class="kicker">Mileage you can bill</p>
+    <h2 class="big">Your odometer,<br>matched.</h2>
+    <p class="lede">Enter the odometer when you start and when you finish. MiLog bills the odometer distance and uses GPS to split it between lowlands, highlands and, if you cross the border, outside Lesotho, each at its own rate.</p>
+  </div>
+</section>
+<div class="split split3">
+  <section class="bleed short" style="min-height:62vh">
+    <img class="bg" src="https://images.pexels.com/photos/41167618/pexels-photo-41167618/free-photo-of-close-up-of-car-dashboard-gauges-and-odometer.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Car dashboard with odometer" loading="lazy">
+    <div class="in"><p class="kicker">Start</p><h3 class="mid-h" style="font-size:clamp(28px,2.8vw,46px)">Odometer in.</h3></div>
+  </section>
+  <section class="bleed short" style="min-height:62vh">
+    <img class="bg" src="https://images.pexels.com/photos/37072314/pexels-photo-37072314/free-photo-of-car-speedometer-display-showing-76-km-h.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Speedometer showing 76 km/h" loading="lazy">
+    <div class="in"><p class="kicker">Drive</p><h3 class="mid-h" style="font-size:clamp(28px,2.8vw,46px)">Every zone counted.</h3></div>
+  </section>
+  <section class="bleed short" style="min-height:62vh">
+    <img class="bg" src="https://images.pexels.com/photos/241188/pexels-photo-241188.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Instrument cluster with odometer" loading="lazy">
+    <div class="in"><p class="kicker">Finish</p><h3 class="mid-h" style="font-size:clamp(28px,2.8vw,46px)">Odometer out. Bill ready.</h3></div>
   </section>
 </div>
 
@@ -143,7 +186,10 @@
     <p class="lede">Email us and we will set up your drivers, with a free 30-day trial.</p>
     <div class="btns">
       <a class="btn" href="mailto:samuel.mefane@maclesotho.com?subject=MiLog%20for%20my%20company">samuel.mefane@maclesotho.com</a>
-      <span class="btn off">Coming soon on Google Play</span>
+    </div>
+    <div class="stores">
+      <a class="store play" data-store="play" aria-label="Get it on Google Play"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play"></a>
+      <a class="store" data-store="appgallery" aria-label="Explore it on AppGallery"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Huawei_AppGallery_Badge_Black_EN.svg" alt="Explore it on AppGallery"></a>
     </div>
   </div>
 </section>
@@ -152,7 +198,8 @@
   <div><a class="brand" href="/"><img src="/logo.png" alt="">MiLog</a><p>Mileage log and offline directions for Lesotho.</p></div>
   <div><div class="b">MiLog</div><a href="/pricing/">Pricing</a><a href="mailto:samuel.mefane@maclesotho.com">samuel.mefane@maclesotho.com</a></div>
   <div><div class="b">Legal</div><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/delete-account/">Delete account</a></div>
-  <div class="credit">© 2026 MiLog by Samuel Mefane. Photos and video from <a href="https://www.pexels.com" style="display:inline">Pexels</a>.</div>
+  <div class="credit">© 2026 MiLog by Samuel Mefane. Photos and video from <a href="https://www.pexels.com" style="display:inline">Pexels</a>. Google Play and the Google Play logo are trademarks of Google LLC. AppGallery badge: <a href="https://commons.wikimedia.org/wiki/File:Huawei_AppGallery_Badge_Black_EN.svg" style="display:inline">Serkan Aydin</a>, CC BY 4.0.</div>
 </footer>
+<script src="/site.js?v=1"></script>
 </body>
 </html>

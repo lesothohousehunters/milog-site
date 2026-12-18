@@ -42,6 +42,7 @@ h1,h2,h3{font-family:var(--display);line-height:.98;letter-spacing:-.02em;margin
 /* split screen: two photos side by side, each with its own words */
 .split{display:grid;grid-template-columns:1fr 1fr;width:100%}
 .split>.bleed{min-height:92vh}
+.split3{grid-template-columns:repeat(3,1fr)}
 .zone-dot{display:inline-block;width:.42em;height:.42em;border-radius:50%;vertical-align:.12em;margin-right:.18em}
 
 /* big numbered list written on a photo */
@@ -91,6 +92,26 @@ h1,h2,h3{font-family:var(--display);line-height:.98;letter-spacing:-.02em;margin
 .body .btn{margin:6px 0}
 .mut{color:var(--mut)}
 
+
+/* ---------- store badges (official badges, links in /site.js) */
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+.store{display:inline-block;position:relative;line-height:0}
+.store img{height:54px;width:auto}
+.store.play img{height:78px;margin:-12px -10px}  /* Google's badge image has built-in padding */
+.store.soon{cursor:default}
+.store.soon::after{content:"Coming soon";position:absolute;left:50%;bottom:-20px;transform:translateX(-50%);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#E8E2DA;white-space:nowrap;line-height:1}
+.stores .btn{margin-left:6px}
+
+/* ---------- real app screenshots in plain phone frames */
+.phones-wrap{background:var(--night);color:#fff;padding:clamp(70px,12vh,130px) var(--pad);overflow:hidden}
+.phones{display:flex;gap:clamp(18px,3vw,44px);margin-top:clamp(40px,7vh,70px);overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory}
+.phone{flex:0 0 auto;width:clamp(210px,19vw,290px);scroll-snap-align:start}
+.phone .frame{position:relative;aspect-ratio:1080/2337;border-radius:42px;padding:11px;background:#16171b;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 2px #2c2e35}
+.phone .frame::before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:14px;height:14px;border-radius:50%;background:#000;z-index:2;box-shadow:0 0 0 2px #22242a}
+.phone img{width:100%;height:100%;object-fit:cover;border-radius:32px;background:#222}
+.phone b{display:block;font-family:var(--display);font-size:20px;margin:22px 0 4px}
+.phone p{margin:0;color:#C9C2B9;font-size:15px}
+
 /* ---------- footer */
 footer{background:var(--night);color:#C9C2B9;padding:50px var(--pad) 40px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px;font-size:15px}
 footer .brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-weight:800;font-size:24px;color:#fff;text-decoration:none}
@@ -109,7 +130,7 @@ footer .credit{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddi
   body{font-size:16px}
   .top{padding:16px 20px;flex-wrap:wrap;row-gap:10px}.top nav{margin-left:0;width:100%;gap:18px;font-size:14px;overflow-x:auto}
   .bleed::after{background:var(--shade-m,linear-gradient(180deg,rgba(11,18,32,.45) 0%,rgba(11,18,32,.6) 40%,rgba(11,18,32,.92) 100%))}
-  .split{grid-template-columns:1fr}.split>.bleed{min-height:80vh}
+  .split,.split3{grid-template-columns:1fr}.split>.bleed{min-height:80vh}.split3>.bleed{min-height:46vh!important}
   .list{grid-template-columns:1fr}
   .plans{grid-template-columns:1fr}.plan+.plan{padding-left:0;border-left:0}
   .incl{grid-template-columns:1fr}
